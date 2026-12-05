@@ -1,0 +1,9 @@
+# Tested together (CPU smoke test). On the GPU machine install jax with CUDA:
+#   pip install "jax[cuda12]==0.7.2"
+# then the rest:
+mujoco==4.0.1
+mujoco-mjx==4.0.1
+warp-lang==1.18.0
+brax==0.14.2
+flax==0.11.2
+numpy
