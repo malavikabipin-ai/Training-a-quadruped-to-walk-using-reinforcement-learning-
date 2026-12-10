@@ -2,6 +2,14 @@
 
 An eight-servo quadruped robot learns to walk toward a goal in simulation using Proximal Policy Optimisation (PPO). The trained policy is then run on the real robot, which is driven over USB serial by an ESP32-S2 mini board.
 
+
+
+https://github.com/user-attachments/assets/b00f0527-dcb2-4746-922c-a6afd28a4040
+
+
+
+
+
 ---
 
 ## How it works
