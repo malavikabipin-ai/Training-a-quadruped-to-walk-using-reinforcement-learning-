@@ -98,7 +98,19 @@ Useful option: `--slowdown 2` plays the viewer at half speed.
 
 ---
 
+
+https://github.com/user-attachments/assets/1b16cb8c-5d07-4d7e-b8ba-3acc4ad6d55a
+
+
+
+
+
+
 ## Running on the real robot
+<img width="573" height="511" alt="image" src="https://github.com/user-attachments/assets/d25c6bfb-65b2-4e66-8d79-d6ed6a4b6f3f" />
+<img width="610" height="608" alt="image" src="https://github.com/user-attachments/assets/6a2d3cd2-2544-4a80-8caf-a1e8f9d42c82" />
+<img width="523" height="530" alt="image" src="https://github.com/user-attachments/assets/e23efa0b-6c35-4441-bca6-d0af915adf44" />
+<img width="495" height="498" alt="image" src="https://github.com/user-attachments/assets/c1d1b2e6-fd67-447f-a147-14fe77f63175" />
 
 ### Electronics
 
